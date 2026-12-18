@@ -1,5 +1,7 @@
 # simforge
 
+> **Installing on Windows?** Go straight to the [Windows install guide](windows/README.md).
+
 Your own SimulationCraft sim site, running on your own PC: Quick Sim, Top Gear,
 a droptimizer for this season's raid and Mythic+ loot, bonus-roll values and a
 stat-weight surface, with a desktop app on top. A Python API takes a SimC addon
@@ -259,5 +261,8 @@ the host, so prefer the baked-in binary on a public server.
   simulating; it's compiled from its source during the Docker build.
 - Loot tables come from the [Blizzard Game Data API](https://develop.battle.net/)
   under its terms of use, fetched with each user's own key.
+- simforge's own code is under the [MIT License](LICENSE). SimulationCraft keeps its own
+  GPL-3.0 license; the Docker image you build contains it, so if you hand that image
+  to someone, point them to simc's source too.
 - Not affiliated with or endorsed by Blizzard Entertainment or Raidbots.
   World of Warcraft is a trademark of Blizzard Entertainment.
