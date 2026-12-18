@@ -257,6 +257,8 @@ the host, so prefer the baked-in binary on a public server.
 
 ## Credits and licenses
 
+- Built largely with [Claude](https://claude.ai) (Anthropic's AI assistant), with
+  design, testing and direction by waxmellthegreat.
 - [SimulationCraft](https://github.com/simulationcraft/simc) (GPL-3.0) does all the
   simulating; it's compiled from its source during the Docker build.
 - Loot tables come from the [Blizzard Game Data API](https://develop.battle.net/)
