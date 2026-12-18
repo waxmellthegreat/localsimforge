@@ -1,0 +1,65 @@
+# Andy - Fire - 2026-12-16 23:00 - US/Illidan
+# SimC Addon 12.0.5-01
+# WoW 12.0.5.60000, TOC 120005
+# Requires SimulationCraft 1205-01 or newer
+
+mage="Andy"
+level=90
+race=dwarf
+region=us
+server=illidan
+role=spell
+professions=tailoring=100/enchanting=100
+spec=fire
+
+# Saved Loadout: Raid ST
+# talents=C8DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMzIzMGAAAGAwMz0sstMDAwmZmx2MzMzYBAAAAALmZmZAAgZMmZmZMzsMAMzQGjBMDjB
+talents=C8DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMzIzMGAAAGAwMz0sstMDAwmZmx2MzMzYBAAAAALmZmZAAgZMmZmZMzsMAMzQGjBMDjB
+
+head=,id=271874,bonus_id=13335/13668/13846/13848,ilevel=344,gem_id=240967,enchant_id=8017
+neck=,id=268265,bonus_id=13335/13668/13848/13987,ilevel=344,gem_id=240894/240916
+shoulder=,id=271562,bonus_id=12854/13335,ilevel=334,enchant_id=8001,redirected_base_stats=268241
+back=,id=268253,bonus_id=13335/13848,ilevel=344
+chest=,id=271567,bonus_id=12854/13440,ilevel=334,enchant_id=7987,redirected_base_stats=251147
+wrist=,id=239648,bonus_id=8960/12384/13668/13751,ilevel=331,gem_id=240900,crafted_stats=36/40
+hands=,id=271565,bonus_id=13335/13848,ilevel=344,redirected_base_stats=268243
+waist=,id=268257,bonus_id=12854/13335/13668,ilevel=334,gem_id=240916
+legs=,id=271563,bonus_id=12854/13335,ilevel=334,enchant_id=7935,redirected_base_stats=268236
+feet=,id=268255,bonus_id=13335/13848,ilevel=344,enchant_id=7963
+finger1=,id=281029,bonus_id=12854/13335/13668,ilevel=334,gem_id=240916,enchant_id=7967
+finger2=,id=159459,bonus_id=12854/13440/13668,ilevel=334,gem_id=240906,enchant_id=7967
+trinket1=,id=273796,bonus_id=12854/13440/13852,ilevel=340
+trinket2=,id=273649,bonus_id=12854/13440/13852,ilevel=340
+main_hand=,id=271092,bonus_id=13335/13848,ilevel=344,enchant_id=8689
+off_hand=,id=245769,bonus_id=8960/13751/13771/13852,ilevel=338,crafted_stats=36/40
+
+### Gear from Bags
+#
+# Venomkeeper's Horrific Cowl (350)
+# head=,id=271874,bonus_id=13335/13668/13846/13848,ilevel=350,gem_id=240967
+#
+# Lightwarden's Bind (334)
+# finger1=,id=251194,bonus_id=12854/13440/13668,ilevel=334,gem_id=240906
+#
+# Pilfered Precious Band (334)
+# finger1=,id=251148,bonus_id=12854/13440/13668,ilevel=334,gem_id=240894
+#
+# Freightrunner's Flask (334)
+# trinket1=,id=250215,bonus_id=12854/13440,ilevel=334
+#
+# Silken Voodoo Drape (330)
+# back=,id=268253,bonus_id=13335/13848,ilevel=330
+
+### Weekly Reward Choices
+#
+# Freightrunner's Flask (346)
+# trinket1=,id=250215,bonus_id=12854/13440,ilevel=346
+#
+# Silken Voodoo Drape (350)
+# back=,id=268253,bonus_id=13335/13848,ilevel=350
+
+### Additional Character Info
+#
+# upgrade_currencies=c:3008:1200
+#
+# checksum=deadbeef

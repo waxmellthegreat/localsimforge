@@ -1,0 +1,53 @@
+services:
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - redis-data:/data
+
+  api:
+    build:
+      context: .
+      args:
+        SIMC_REF: ${SIMC_REF:-midnight}
+        BUILD_THREADS: ${BUILD_THREADS:-4}
+        MARCH_NATIVE: ${MARCH_NATIVE:-}
+        PGO: ${PGO:-1}
+    image: simforge:${SIMC_REF:-midnight}
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      MAX_COMBINATIONS: ${MAX_COMBINATIONS:-2000}
+      BLIZZARD_CLIENT_ID: ${BLIZZARD_CLIENT_ID:-}
+      BLIZZARD_CLIENT_SECRET: ${BLIZZARD_CLIENT_SECRET:-}
+    volumes:
+      - blizzard-cache:/data/blizzard
+    ports:
+      - "8000:8000"
+    depends_on: [redis]
+
+  worker:
+    image: simforge:${SIMC_REF:-midnight}
+    command: ["rq", "worker", "sims", "--url", "redis://redis:6379/0", "--with-scheduler"]
+    environment:
+      REDIS_URL: redis://redis:6379/0
+      SIMC_RUNNER: local
+      SIMC_THREADS: ${SIMC_THREADS:-4}
+      SIMC_PROFILESET_THREADS: ${SIMC_PROFILESET_THREADS:-0}
+      SIMC_TIMEOUT: ${SIMC_TIMEOUT:-1800}
+      BLIZZARD_CLIENT_ID: ${BLIZZARD_CLIENT_ID:-}
+      BLIZZARD_CLIENT_SECRET: ${BLIZZARD_CLIENT_SECRET:-}
+    volumes:
+      - blizzard-cache:/data/blizzard
+    depends_on: [redis, api]
+    # One sim per worker; scale with `docker compose up -d --scale worker=N`.
+    # Keep N * SIMC_THREADS at or below your CPU core count.
+    deploy:
+      replicas: ${WORKERS:-1}
+      resources:
+        limits:
+          cpus: "${SIMC_THREADS:-4}"
+          memory: ${WORKER_MEMORY:-8g}
+
+volumes:
+  redis-data:
+  blizzard-cache:   # Encounter Journal responses (loot tables), refreshed weekly

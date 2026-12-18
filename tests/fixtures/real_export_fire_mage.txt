@@ -1,0 +1,151 @@
+# Icmage - Fire - 2026-12-17 09:28 - US/Illidan
+# SimC Addon 12.1.7-01
+# WoW 12.1.7.71423, TOC 120107
+# Requires SimulationCraft 1000-01 or newer
+
+mage="Icmage"
+level=90
+race=human
+region=us
+server=illidan
+role=spell
+professions=alchemy=87/tailoring=100
+spec=fire
+# loot_spec=arcane
+
+talents=C8DAche08tHz49KSVf7iKFnyuNzwYZmZmFMzIzMzMAAAmZZGzMLzCEAAwiZG2mZmZGbAAAAAYxMzMDAAMzwMzMzMzsAMzACjxgBjB
+
+# Saved Loadout: default
+# talents=C8DAche08tHz49KSVf7iKFnyuNzwYZm5BmFmZGMzMDAAADAYmZMLbbzAAsZmZsNzMzMWAAAAAwiZGzAAAzYMzMzYmZZAYmBGjBMDjB
+
+omnium_talents=136821:1/136817:1/136819:1/136822:1/141198:1/141201:1/141294:1
+
+# Crown of the Primal Leywarden (334)
+head=,id=271564,enchant_id=8017,gem_id=240916,bonus_id=13334/6652/13846/12854/13696/13692/13698/1587/13695,redirected_base_stats=271874
+# Aqirbane Reliquary (341)
+neck=,id=268265,gem_id=240916/240983,bonus_id=6652/13668/13334/13987/12856
+# Primal Leywarden's Manaflux (334)
+shoulder=,id=271562,enchant_id=8001,bonus_id=12854/13694/13697/1587,redirected_base_stats=272236
+# Silken Voodoo Drape (334)
+back=,id=268253,bonus_id=6652/13662/13334/12854
+# Crest of the Primal Leywarden (334)
+chest=,id=271567,enchant_id=7987,bonus_id=6652/13440/13690/13698/12854,redirected_base_stats=251139
+# Martyr's Bindings (331)
+wrist=,id=239648,bonus_id=12214/13667/12497/13751/14001/8792/13836/13696,content_tuning=3615,crafted_stats=36/32,crafting_quality=5
+# Pyrewalker's Gloves (321)
+hands=,id=272233,bonus_id=6652/13662/12846,content_tuning=6015
+# Martyr's Waistwrap (331)
+waist=,id=239649,bonus_id=12214/13667/12497/13751/14001/8960/12384/8793/13836/13696,content_tuning=3615,crafted_stats=49/40,crafting_quality=5
+# Primal Leywarden's Tailored Legwraps (334)
+legs=,id=271563,enchant_id=7937,bonus_id=13334/6652/14049/13693/13698/12854,redirected_base_stats=281235
+# Cackling Soultreads (334)
+feet=,id=268255,enchant_id=7963,bonus_id=6652/13662/13334/12854
+# Band of the Swarmcaller (334)
+finger1=,id=281029,enchant_id=7967,gem_id=240892,bonus_id=6652/13668/13334/12854
+# Colubrine Band (334)
+finger2=,id=272147,enchant_id=7967,gem_id=240900,bonus_id=13668/12854,content_tuning=7481
+# Gebbo's Bottomless Bag (341)
+trinket1=,id=270164,bonus_id=6652/13334/12856
+# Wavecaller's Seastone (341)
+trinket2=,id=270167,bonus_id=6652/13334/12856
+# Jan'thrazet, the Soul Fang (341)
+main_hand=,id=271092,enchant_id=8039,bonus_id=6652/13334/12856
+# Aln'hara Lantern (337)
+off_hand=,id=245769,bonus_id=12214/13667/13852/12497/13751/14001/13771/8960/8793/13836,content_tuning=3615,crafted_stats=49/36,crafting_quality=5
+
+### Gear from Bags
+#
+# Masterwork Sin'dorei Amulet (285)
+# neck=,id=240950,gem_id=240983,bonus_id=12214/13667/12497/12066/8793/13622,content_tuning=3615,crafted_stats=40/49,crafting_quality=5
+#
+# Reshii Wraps (170)
+# back=,id=235499,enchant_id=7403,gem_id=238044,bonus_id=12401/9893/12257
+#
+# Chestwrap of Palpable Terror (298)
+# chest=,id=281236,bonus_id=6652/13662/13333/12835/11215/14049,content_tuning=7307
+#
+# Arcanoweave Bracers (285)
+# wrist=,id=239660,gem_id=240900,bonus_id=12214/13667/8960/12497/12066/13622/12666,content_tuning=3615,crafting_quality=5
+#
+# Pledgebearer's Poleyns (292)
+# legs=,id=272259,bonus_id=12833/6652/11215/13662,content_tuning=6015
+#
+# Arcanoweave Treads (285)
+# feet=,id=239662,enchant_id=7963,bonus_id=12214/13667/8960/12497/12066/13622,content_tuning=3615,crafting_quality=5
+#
+# Masterwork Sin'dorei Band (285)
+# finger1=,id=240949,enchant_id=7967,gem_id=240900,bonus_id=12214/13667/12497/12066/8791/13622,content_tuning=3615,crafted_stats=36/40,crafting_quality=5
+#
+# Void-Reaper's Libram (292)
+# trinket1=,id=251785,bonus_id=12833/6652/11215,content_tuning=6015
+#
+# Twisted Horror's Tendril (334)
+# trinket1=,id=281215,bonus_id=6652/13334/12854
+#
+# Ever-Collapsing Void Fissure (305)
+# trinket1=,id=251786,bonus_id=12841/6652,content_tuning=4898
+#
+# Drum of Renewed Bonds (321)
+# trinket1=,id=248583,bonus_id=6652/13184/12846,content_tuning=4898
+#
+# Primal Philosopher's Stone (168)
+# trinket1=,id=241291,bonus_id=12249/12248/4785/12494,content_tuning=3615,crafting_quality=2
+#
+# Spirit-Reaver (292)
+# main_hand=,id=272277,bonus_id=12833/6652/11215,content_tuning=6015
+#
+# Harrowed Partisan (292)
+# main_hand=,id=272272,bonus_id=12833/6652/11215,content_tuning=6015
+#
+# Lu'selama, Light's Justice (298)
+# main_hand=,id=280799,bonus_id=6652/13333/12835/11215,content_tuning=7307
+#
+# Forgotten Eidolon's Dagger (292)
+# main_hand=,id=272266,bonus_id=12833/6652/11215,content_tuning=6015
+#
+# Sanctified Knight's Phoenixblade (318)
+# main_hand=,id=281056,bonus_id=6652/13334/12849
+#
+# Spiritbound Focus (272)
+# main_hand=,id=272271,bonus_id=12819/6652,content_tuning=6015
+#
+# Aln'hara Cane (331)
+# main_hand=,id=245770,enchant_id=8689,bonus_id=12214/13667/12497/13751/14004/13771/8960/8793/13836,content_tuning=3615,crafted_stats=49/32,crafting_quality=5
+#
+# Jan'thrazet, the Soul Fang (308)
+# main_hand=,id=271092,bonus_id=6652/13333/12838/11215,content_tuning=7359
+#
+# Wailing Bulwark (292)
+# off_hand=,id=272276,bonus_id=12833/6652/11215,content_tuning=6015
+#
+# Soulsinger's Horn (321)
+# off_hand=,id=272275,bonus_id=6652/12846,content_tuning=4898
+#
+# Soulsinger's Horn (292)
+# off_hand=,id=272275,bonus_id=12833/41/11215,content_tuning=6015
+
+### Additional Character Info
+#
+# catalyst_currencies=2813:8/3269:8/3116:8/3378:8/3465:7
+#
+# upgrade_currencies=c:3442:10/c:3445:9/c:3443:10/c:3444:25/c:3446:20/i:280562:5/i:224072:3/i:274476:9/i:231756:5/i:232875:6/i:231769:2
+#
+# slot_high_watermarks=0:334:344/1:341:344/2:334:334/3:334:334/4:331:344/5:334:344/6:334:334/7:331:334/8:321:334/9:334:334/10:341:344/11:334:334/12:331:334/13:341:341/14:46:341/15:0:341/16:337:337
+#
+# upgrade_achievements=19326/19397/19398/19577/19578/19579/40107/40115/40118/40939/40942/40943/40944/40945/41886/41887/41888/41892/42767/42768/42769/42770/61809/62410/62411/62412/62414/62416
+#
+# bonus_roll_currencies=3418:6/3511:0
+#
+# bonus_roll_items=3418:278284:5:4:268265:62/3418:278284:5:4:271874:62/3418:278284:95:4:271092:62/3418:278286:5:2:270164:62/3418:278290:95:4:268253:62/3418:286019:5:3:281235:62/3418:286019:95:3:281029:62/3418:286019:95:3:281056:62/3418:286019:95:3:281215:62
+
+
+# Saved Loadout: sf raid
+# talents=C8DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMzIzMzAAAwAAmZmmlttZAA2MzM2mZmZGLAAAAAYxMjZAAgZMmZmZMzsMAMzQGjBMDjB
+# Saved Loadout: ff raid
+# talents=C8DAAAAAAAAAAAAAAAAAAAAAAYGGLzMzswMzIzMzAAAwMLzYmZZWgAAAWMzw2MzMzYBAAAAALmZMDAAMzwMzMzMzsAMzAyYMGMYMA
+# Saved Loadout: ff mdun
+# talents=C8DAAAAAAAAAAAAAAAAAAAAAAMzwYZmZmFMzIzMzMAAAmZZGzMLzCEAAwiZG2mZmZGbAAAAAYxMzMDAAMzwMzMzMzsAMzACjxgBjB
+# Saved Loadout: sf mdun
+# talents=C8DAche08tHz49KSVf7iKFnyuNzwYZm5BmFmZGZmZGAAAGAwMz0sstNDAwmZmx2MzMzYBAAAAALmZMDAAMjxMzMjZmlBgZGyYMgZYMA
+
+# Checksum: d55b97a5

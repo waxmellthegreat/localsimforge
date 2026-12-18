@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.venv/
+build/
+dist/
+*.spec
+# Blizzard API data: their terms allow keeping it 30 days at most, and not sharing it
+season_dump.json

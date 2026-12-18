@@ -1,0 +1,119 @@
+{
+  "_about": "Current season for the Upgrades (droptimizer) tab. Edit this file each season; instance names must match the Encounter Journal. Item levels are from method.gg's Midnight Season 2 guides (checked 2026-12-17); their pages disagree in places, so double-check against the game and adjust. 'tier' is simc's tier tag for this season's class sets (used for catalyst conversions).",
+  "name": "Midnight Season 2",
+  "tier": "MID2",
+  "raids": [
+    "The Venomous Abyss",
+    "The Tidebound Grotto"
+  ],
+  "dungeons": [
+    "Altar of Fangs",
+    "Murder Row",
+    "Den of Nalorakk",
+    "The Blinding Vale",
+    "Voidscar Arena",
+    "King's Rest",
+    "Temple of Sethraliss",
+    "Ruby Life Pools"
+  ],
+  "item_levels": [
+    {
+      "label": "Champion 1/6 (Normal raid, Mythic 0)",
+      "ilevel": 292
+    },
+    {
+      "label": "Champion 4/6",
+      "ilevel": 302
+    },
+    {
+      "label": "Champion 6/6 (max)",
+      "ilevel": 308
+    },
+    {
+      "label": "Hero 1/6 (Heroic raid)",
+      "ilevel": 305
+    },
+    {
+      "label": "Hero 3/6",
+      "ilevel": 311
+    },
+    {
+      "label": "Hero 6/6 (max)",
+      "ilevel": 321
+    },
+    {
+      "label": "Myth 1/6 (Mythic raid)",
+      "ilevel": 318
+    },
+    {
+      "label": "Myth 3/6",
+      "ilevel": 324
+    },
+    {
+      "label": "Myth 6/6 (max)",
+      "ilevel": 334
+    },
+    {
+      "label": "Mythic final two bosses",
+      "ilevel": 344
+    }
+  ],
+  "default_item_level": 318,
+  "track_item_levels": {
+    "Champion": [
+      292,
+      295,
+      298,
+      302,
+      305,
+      308
+    ],
+    "Hero": [
+      305,
+      308,
+      311,
+      315,
+      318,
+      321
+    ],
+    "Myth": [
+      318,
+      321,
+      324,
+      328,
+      331,
+      334
+    ]
+  },
+  "bonus_roll": {
+    "_about": "Item level of a bonus roll = track rank for the boss. Ranks follow method.gg's Mythic per-boss table; using the same ranks on Normal/Heroic is an assumption, and so is rank 4 for the last two bosses there. Overrides win.",
+    "raid_difficulties": {
+      "Normal": "Champion",
+      "Heroic": "Hero",
+      "Mythic": "Myth"
+    },
+    "boss_rank": {
+      "Nymrissa Wavecaller": 1,
+      "Nek'zali the Soulcoiler": 1,
+      "Entombed Sentinels": 2,
+      "The Lost Explorers": 2,
+      "Vashnik the Malignant": 3,
+      "Sszorak": 3,
+      "The Twin Fangs": 3,
+      "The Coiled Altar": 4,
+      "Ula'tek": 4
+    },
+    "default_rank": 1,
+    "item_level_overrides": {
+      "Mythic": {
+        "The Coiled Altar": 344,
+        "Ula'tek": 344
+      }
+    },
+    "dungeon": {
+      "label": "Mythic+ 10+",
+      "track": "Hero",
+      "rank": 3
+    }
+  }
+}
